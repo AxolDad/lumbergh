@@ -2,8 +2,6 @@
 
 ![Original illustration of a retro office manager holding a coffee mug, beside the words “One cover sheet. No busywork.”](assets/lumbergh.svg)
 
-[View the original film still: Gary Cole as Bill Lumbergh in *Office Space* (1999)](https://en.wikipedia.org/wiki/File:Bill_Lumbergh_Office_Space.jpeg).
-
 One development skill for **building the right thing, verifying it, and getting the work onto `main`**. It brings engineering, interface design, visual judgment, and branch hygiene into one workflow without turning each change into four reviews.
 
 [Install](#install) · [Use it](#use-it) · [Credits](#credits) · [Validation](#validation) · [License](#license)
@@ -43,7 +41,13 @@ Lumbergh is an independent workflow by **AxolDad**. It credits and routes to the
 | [Taste Skill](https://github.com/Leonxlnx/taste-skill) | **Leonxlnx**, creator and maintainer of `design-taste-frontend`. |
 | [AxolDad Prune](https://github.com/AxolDad/axoldad-prune) | **AxolDad**. Git integration evidence, recovery, and scoped cleanup. |
 
-The name is a nod to Bill Lumbergh in *Office Space*, written and directed by Mike Judge. The header is an original office-character illustration for this project. The linked still is credited on the Wikipedia file page to Mike Judge and/or 20th Century Studios; it is not hosted or embedded here. No affiliation is implied.
+## Why Lumbergh?
+
+Bill Lumbergh made the cover sheet more important than the work. This skill is named after him for doing the opposite.
+
+<img src="https://upload.wikimedia.org/wikipedia/en/2/2e/Bill_Lumbergh_Office_Space.jpeg" alt="Gary Cole as Bill Lumbergh in Office Space" width="200" height="285">
+
+*Gary Cole as Bill Lumbergh in Office Space (1999), written and directed by Mike Judge. [Still via Wikipedia](https://en.wikipedia.org/wiki/File:Bill_Lumbergh_Office_Space.jpeg); credited there to Mike Judge and/or 20th Century Studios. No affiliation implied.*
 
 ## Validation
 
@@ -55,4 +59,4 @@ The package check covers the skill entry point, local references, credited links
 
 ## License
 
-Lumbergh’s original skill, documentation, tests, and header illustration are released under the [MIT License](LICENSE). The linked *Office Space* still and credited upstream projects are not covered by this license.
+Lumbergh’s original skill, documentation, tests, and header illustration are released under the [MIT License](LICENSE). The *Office Space* still and credited upstream projects are not covered by this license.
