@@ -2,7 +2,7 @@
 
 <img src="https://upload.wikimedia.org/wikipedia/en/2/2e/Bill_Lumbergh_Office_Space.jpeg" alt="Gary Cole as Bill Lumbergh in Office Space" width="200" height="285">
 
-*Gary Cole as Bill Lumbergh in Office Space (1999), written and directed by Mike Judge. [Still via Wikipedia](https://en.wikipedia.org/wiki/File:Bill_Lumbergh_Office_Space.jpeg); credited there to Mike Judge and/or 20th Century Studios. No affiliation implied.*
+*Gary Cole in Office Space (1999) · [Still via Wikipedia](https://en.wikipedia.org/wiki/File:Bill_Lumbergh_Office_Space.jpeg)*
 
 One development skill for **building the right thing, verifying it, and getting the work onto `main`**. It brings engineering, interface design, visual judgment, and branch hygiene into one workflow without turning each change into four reviews.
 
