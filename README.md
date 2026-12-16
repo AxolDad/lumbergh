@@ -15,7 +15,7 @@ mkdir -p ~/.agents/skills
 git clone https://github.com/AxolDad/lumbergh.git ~/.agents/skills/lumbergh
 ```
 
-This installs one skill for compatible agents that discover that directory. If you already have a local Lumbergh installation, keep it until you have compared it with the public version. The source skills are optional for the built-in workflow and can be used directly when installed; Lumbergh does not install or update them for you.
+Run `$lumbergh` in your coding agent. The four source skills are optional.
 
 ## Use it
 
@@ -28,7 +28,7 @@ This installs one skill for compatible agents that discover that directory. If y
 | **Taste** | Keep the product’s identity. Make deliberate choices about layout, language, and what the page shows. |
 | **Delivery** | Give the work an owner and a destination. Verify what reached the target before retiring a branch. |
 
-Lumbergh considers all four lenses. A backend retry does not need a visual redesign, and a design critique does not authorize a rewrite. The workflow does not grant permission to merge, deploy, or prune a project.
+Use all four lenses where they fit. On a backend fix, focus on reliability, proof, and delivery.
 
 Read the [skill](SKILL.md), [routing guide](references/routing.md), and [branch and release workflow](references/delivery.md).
 
