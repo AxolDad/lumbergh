@@ -1,0 +1,4 @@
+interface:
+  display_name: "Lumbergh"
+  short_description: "Build, verify, and get good work onto main"
+  default_prompt: "Use $lumbergh to build and verify this change, then take it to the authorized delivery stage."
