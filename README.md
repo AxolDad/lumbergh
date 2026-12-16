@@ -1,4 +1,4 @@
-# Lumbergh
+# Lumbergh: A Development Skill for AI Coding Agents
 
 <img src="https://upload.wikimedia.org/wikipedia/en/2/2e/Bill_Lumbergh_Office_Space.jpeg" alt="Gary Cole as Bill Lumbergh in Office Space" width="200" height="285">
 
