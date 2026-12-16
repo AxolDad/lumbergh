@@ -1,13 +1,52 @@
 # Lumbergh
 
-**One cover sheet. No busywork.**
+![Original illustration of a retro office manager holding a coffee mug, beside the words “One cover sheet. No busywork.”](assets/lumbergh.svg)
 
-One user-level development skill that combines Ponytail’s engineering discipline, Impeccable’s usability checks, Taste’s design judgment, and AxolDad Prune’s integration and recovery workflow.
+One development skill for **building the right thing, verifying it, and getting the work onto `main`**. It brings engineering, interface design, visual judgment, and branch hygiene into one workflow without turning each change into four reviews.
 
-Invoke `$lumbergh` and describe the outcome. It considers all four lenses, applies the relevant ones, and records what was actually verified. It does not change branch protections, merge, deploy, or delete work on its own.
+[Install](#install) · [Use it](#use-it) · [Credits](#credits) · [Validation](#validation)
 
-Example:
+## Install
 
-> Use Lumbergh to make this flow easier on a phone. Keep the product’s visual identity, test the normal and failure paths, and prepare a reviewable change.
+```sh
+mkdir -p ~/.agents/skills
+git clone https://github.com/AxolDad/lumbergh.git ~/.agents/skills/lumbergh
+```
 
-[Skill entry point](SKILL.md) · [Skill routing](references/routing.md) · [Branch and release workflow](references/delivery.md)
+This installs one skill for compatible agents that discover that directory. If you already have a local Lumbergh installation, keep it until you have compared it with the public version. The source skills are optional for the built-in workflow and can be used directly when installed; Lumbergh does not install or update them for you.
+
+## Use it
+
+> Use `$lumbergh` to make this flow easier on a phone. Keep the product’s identity, test the normal and failure paths, and prepare the change for review.
+
+| Lens | What it contributes |
+| --- | --- |
+| **Engineering** | Start from the real problem. Reuse the existing path and build the smallest complete change. |
+| **Usability** | Test the actual interaction, including mobile, accessibility, and what happens when it fails. |
+| **Taste** | Keep the product’s identity. Make deliberate choices about layout, language, and what the page shows. |
+| **Delivery** | Give the work an owner and a destination. Verify what reached the target before retiring a branch. |
+
+Lumbergh considers all four lenses. A backend retry does not need a visual redesign, and a design critique does not authorize a rewrite. The workflow does not grant permission to merge, deploy, or prune a project.
+
+Read the [skill](SKILL.md), [routing guide](references/routing.md), and [branch and release workflow](references/delivery.md).
+
+## Credits
+
+Lumbergh is an independent workflow by **AxolDad**. It credits and routes to these projects rather than bundling their implementations:
+
+| Project | Creator and contribution |
+| --- | --- |
+| [Ponytail](https://github.com/DietrichGebert/ponytail) · [AxolDad fork](https://github.com/AxolDad/ponytail) | **Dietrich Gebert**, original Ponytail. The approach is also available with Karpathy-style engineering guidance in [Abdullah Hameed Khan’s combined skill](https://github.com/AbdullahHameedKhan/karpathy-ponytail-skills). |
+| [Impeccable](https://github.com/pbakaus/impeccable) | **Paul Bakaus**. Impeccable started from [Anthropic’s frontend-design skill](https://github.com/anthropics/skills/tree/main/skills/frontend-design). |
+| [Taste Skill](https://github.com/Leonxlnx/taste-skill) | **Leonxlnx**, creator and maintainer of `design-taste-frontend`. |
+| [AxolDad Prune](https://github.com/AxolDad/axoldad-prune) | **AxolDad**. Git integration evidence, recovery, and scoped cleanup. |
+
+The name is a nod to Bill Lumbergh in *Office Space*, written and directed by Mike Judge. The header is an original office-character illustration for this project, not a film still or an official logo. No affiliation is implied.
+
+## Validation
+
+```sh
+python -B -m unittest discover -s tests -v
+```
+
+The package check covers the skill entry point, local references, credited links, and SVG. Independent workflow checks exercise mobile polish without a redesign, a backend-only change, and a squash-merged branch with later work. See [the test cases](references/validation.md).
