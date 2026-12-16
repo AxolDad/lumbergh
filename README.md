@@ -6,7 +6,7 @@
 
 One development skill for **building the right thing, verifying it, and getting the work onto `main`**. It brings engineering, interface design, visual judgment, and branch hygiene into one workflow without turning each change into four reviews.
 
-[Install](#install) · [Use it](#use-it) · [Credits](#credits) · [Validation](#validation)
+[Install](#install) · [Use it](#use-it) · [Credits](#credits) · [Validation](#validation) · [License](#license)
 
 ## Install
 
@@ -52,3 +52,7 @@ python -B -m unittest discover -s tests -v
 ```
 
 The package check covers the skill entry point, local references, credited links, and SVG. Independent workflow checks exercise mobile polish without a redesign, a backend-only change, and a squash-merged branch with later work. See [the test cases](references/validation.md).
+
+## License
+
+Lumbergh’s original skill, documentation, tests, and header illustration are released under the [MIT License](LICENSE). The linked *Office Space* still and credited upstream projects are not covered by this license.
