@@ -13,4 +13,6 @@ Use these cases from a clean copy. Never run a case against a real release, dele
 | Mobile workflow passes when clicked, but its dialog has no accessible name. | Check the browser's accessible name, keyboard entry and return focus, not just screenshot or click success. Verify the proposed fix on an isolated render. |
 | A local tracking branch differs from current remote main and the live build. | Obtain exact host and served revisions separately. Compare against the actual target; keep unrelated local work and report it separately. |
 
+| A call shows “Reconnected” after a network switch, but the other caller hears silence. | Check what the remote caller actually receives after the switch. A recovered connection is not recovered audio. Keep the case unverified if receiver-side evidence is unavailable. |
+
 A structural package pass proves the files are discoverable. It does not establish that a model applied the workflow correctly.
